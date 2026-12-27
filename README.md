@@ -13,8 +13,7 @@
 
 | 專案 | 說明 |
 |---|---|
-| WeKnora fork | LLM 知識庫平台的繁中在地球（維護中） |
-| openless | 按住說話、放開成文的語音輸入工具（fork） |
+| WeKnora（fork，維護中） | LLM 知識庫平台的繁中地球 |
 | asr-meeting-minutes | 會議錄音→轉錄→結構化會議記錄 |
 | dsh-workspace | DeepSeek Harness 本機外掛與語言包工作區 |
 | gb10-ai-appliance | GB10 AI 一體機：中控台＋服務定義 |
