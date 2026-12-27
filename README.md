@@ -13,7 +13,7 @@
 
 | 專案 | 說明 |
 |---|---|
-| WeKnora（fork，維護中） | LLM 知識庫平台的繁中地球 |
+| WeKnora（fork，維護中） | LLM 知識庫平台的繁體中文（台灣）在地化版 |
 | asr-meeting-minutes | 會議錄音→轉錄→結構化會議記錄 |
 | dsh-workspace | DeepSeek Harness 本機外掛與語言包工作區 |
 | gb10-ai-appliance | GB10 AI 一體機：中控台＋服務定義 |
